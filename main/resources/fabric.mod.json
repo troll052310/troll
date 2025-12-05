@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "jellyv1",
+  "version": "${version}",
+  "name": "JellyV1",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/jellyv1/icon.png",
+  "environment": "client",
+
+  "entrypoints": {
+    "main": [
+      "org.troll.jelly.JellyV1"
+    ]
+  },
+
+  "mixins": [
+    "jellyv1.mixins.json"
+  ],
+
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "",
+    "minecraft": "${minecraft_version}"
+  }
+}
+
